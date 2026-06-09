@@ -1,0 +1,251 @@
+hospital_id,hospital_name,city,state,cms_provider_number
+HSP-US-100001,Mount Sinai Hospital,North Deniseside,AL,279451
+HSP-US-100002,NewYork-Presbyterian Hospital,Port Melindaburgh,NM,660086
+HSP-US-100003,Massachusetts General Hospital,Lewisfurt,AR,864544
+HSP-US-100004,Houston Methodist Hospital,South Aaron,KS,356702
+HSP-US-100005,Johns Hopkins Hospital,Mitchellside,VT,271339
+HSP-US-100006,Cleveland Clinic Main Campus,Mooreport,AR,584714
+HSP-US-100007,Cedars-Sinai Medical Center,Lake Leeton,NJ,497887
+HSP-US-100008,Mayo Clinic Rochester,North Susan,HI,383060
+HSP-US-100009,Duke University Hospital,New Carlosbury,DE,771088
+HSP-US-100010,Henry Ford Hospital,New Brooke,CO,821590
+HSP-US-100011,Sandovalshire Medical Center,Sarahborough,VT,684004
+HSP-US-100012,Johnfurt Medical Center,Lake Debbie,MD,330283
+HSP-US-100013,North Stephenshire Medical Center,North Amandahaven,DC,817870
+HSP-US-100014,Nicolebury Medical Center,Justinmouth,ND,440035
+HSP-US-100015,Cherylhaven Medical Center,Lake Lisaport,CT,983794
+HSP-US-100016,West Darrell Medical Center,Lake Angelaview,PA,905635
+HSP-US-100017,Lake Matthew Medical Center,Williamview,AR,913694
+HSP-US-100018,Lake Rodneyview Medical Center,North Matthewberg,KS,158655
+HSP-US-100019,Lake Scott Medical Center,Hoffmanville,UT,340174
+HSP-US-100020,New Barry Medical Center,Brandiberg,DC,961722
+HSP-US-100021,West Michaelton Medical Center,Jasonbury,CT,133659
+HSP-US-100022,Kimberlychester Medical Center,East Michelle,HI,944151
+HSP-US-100023,Johnsonmouth Medical Center,Phambury,GA,430776
+HSP-US-100024,South Monicafort Medical Center,East Lisa,MI,520651
+HSP-US-100025,Loribury Medical Center,North Donna,MA,380746
+HSP-US-100026,Michelleview Medical Center,Darlenefurt,ND,169403
+HSP-US-100027,Sheilaville Medical Center,Gregoryview,CT,321231
+HSP-US-100028,Reedmouth Medical Center,Obrienhaven,MS,694731
+HSP-US-100029,West Bradley Medical Center,Smithside,VA,852787
+HSP-US-100030,West Ryan Medical Center,Cindyville,ME,429963
+HSP-US-100031,Elizabethmouth Medical Center,Terryside,ID,322955
+HSP-US-100032,Ortegafurt Medical Center,New Ashley,OH,787277
+HSP-US-100033,West Justinchester Medical Center,Stevenmouth,IL,623481
+HSP-US-100034,Leonburgh Medical Center,West Zacharymouth,WV,514850
+HSP-US-100035,Lake Lance Medical Center,East Andrew,NJ,774079
+HSP-US-100036,South Robertshire Medical Center,Lake Heather,MO,581141
+HSP-US-100037,East Diana Medical Center,Port Michelleville,NE,249811
+HSP-US-100038,East Linda Medical Center,Williamsbury,DE,377746
+HSP-US-100039,Andersonmouth Medical Center,Stephaniemouth,VA,246413
+HSP-US-100040,Rivasside Medical Center,Merrittfort,KS,358607
+HSP-US-100041,Port Dana Medical Center,Simsview,CA,881177
+HSP-US-100042,Jimmymouth Medical Center,Patricialand,FL,688637
+HSP-US-100043,South Heather Medical Center,North Robert,ND,665158
+HSP-US-100044,Perryborough Medical Center,Priceshire,AK,375504
+HSP-US-100045,Woodsstad Medical Center,Karenchester,WA,883300
+HSP-US-100046,South Jeffrey Medical Center,Tuckerfurt,TN,712982
+HSP-US-100047,Ramseymouth Medical Center,New Amanda,MO,549245
+HSP-US-100048,North Dawnberg Medical Center,Whiteview,MD,711878
+HSP-US-100049,South Mark Medical Center,Ramirezchester,CO,518801
+HSP-US-100050,Smithside Medical Center,West Jeffreyland,SD,479580
+HSP-US-100051,Port Anthonybury Medical Center,Port Andrew,IA,329974
+HSP-US-100052,South Elizabeth Medical Center,South Holly,MN,245051
+HSP-US-100053,New Catherine Medical Center,Port Loriport,OR,634277
+HSP-US-100054,West Barbarafurt Medical Center,Davidborough,OR,617488
+HSP-US-100055,North Heidi Medical Center,Melissaville,OK,195325
+HSP-US-100056,West Amandastad Medical Center,New Deborahtown,MT,892495
+HSP-US-100057,Garciastad Medical Center,Zimmermanchester,VA,149405
+HSP-US-100058,Christinaside Medical Center,Marshallshire,MD,214975
+HSP-US-100059,Port Sarah Medical Center,Nicolebury,NH,260265
+HSP-US-100060,Rogersfort Medical Center,Hunterborough,KS,757924
+HSP-US-100061,Joshuaview Medical Center,New Stacyland,VA,267753
+HSP-US-100062,Freemanbury Medical Center,Brewerfort,WY,930555
+HSP-US-100063,North Kellyfurt Medical Center,West Elizabeth,NJ,813536
+HSP-US-100064,Ronaldside Medical Center,Michaelmouth,ME,542666
+HSP-US-100065,Jerryborough Medical Center,Davidside,UT,725380
+HSP-US-100066,East Javier Medical Center,Hillshire,NC,166613
+HSP-US-100067,Tinaborough Medical Center,Jeremyburgh,AL,503457
+HSP-US-100068,West Brandon Medical Center,New Kellyberg,WV,500156
+HSP-US-100069,Garciatown Medical Center,Taylormouth,HI,724834
+HSP-US-100070,West Shelleyfort Medical Center,Port Cameronfort,OK,590785
+HSP-US-100071,East Edwardshire Medical Center,Christopherbury,OH,654816
+HSP-US-100072,Obrienbury Medical Center,Hayesmouth,OR,363626
+HSP-US-100073,Torreston Medical Center,Port Jaredborough,TN,680099
+HSP-US-100074,East Johnside Medical Center,East Aaronmouth,PA,112038
+HSP-US-100075,Carterbury Medical Center,Jasminemouth,TX,813328
+HSP-US-100076,West Kristin Medical Center,South Danny,SD,855731
+HSP-US-100077,West Margaret Medical Center,North Gabrielport,WA,220116
+HSP-US-100078,Scottmouth Medical Center,Hollyview,ND,814825
+HSP-US-100079,Kimton Medical Center,Navarroview,CO,663054
+HSP-US-100080,Lake Mary Medical Center,Port Emilyview,AZ,887352
+HSP-US-100081,South April Medical Center,Moonburgh,NE,379786
+HSP-US-100082,Costafort Medical Center,Rickymouth,CT,905934
+HSP-US-100083,West Robert Medical Center,Robertsfurt,WV,772097
+HSP-US-100084,South Christopherview Medical Center,Darrellfurt,NY,456699
+HSP-US-100085,Lake Mollymouth Medical Center,Brownhaven,RI,216970
+HSP-US-100086,Garrettton Medical Center,West Andrea,NV,407757
+HSP-US-100087,Martinezbury Medical Center,West Andrea,MT,555884
+HSP-US-100088,East Victoriaville Medical Center,Valentineberg,VT,265840
+HSP-US-100089,Williamview Medical Center,Davenportfort,NH,575763
+HSP-US-100090,South James Medical Center,Port Chad,WY,103402
+HSP-US-100091,Morganhaven Medical Center,Loriport,ME,857168
+HSP-US-100092,Grimesmouth Medical Center,Reedside,ND,854639
+HSP-US-100093,Gibsonmouth Medical Center,Lake John,IN,376183
+HSP-US-100094,Williamsfort Medical Center,Hughesberg,AZ,624902
+HSP-US-100095,New Tammy Medical Center,Mollymouth,NC,898975
+HSP-US-100096,Smithberg Medical Center,Pittsberg,NJ,287330
+HSP-US-100097,Matthewfurt Medical Center,Port Markside,MD,632342
+HSP-US-100098,Brennanton Medical Center,East Crystalport,WA,211579
+HSP-US-100099,South Tiffanyville Medical Center,Jacksonport,AK,755674
+HSP-US-100100,West Lauraport Medical Center,Nicholasberg,NC,412942
+HSP-US-100101,Knightburgh Medical Center,East Christian,MS,982554
+HSP-US-100102,South Roberta Medical Center,East Steven,NH,769987
+HSP-US-100103,Elizabethmouth Medical Center,Ericaburgh,NV,632323
+HSP-US-100104,Vanessaport Medical Center,Vaughnmouth,ME,738551
+HSP-US-100105,South Melissa Medical Center,East Patrickstad,LA,308573
+HSP-US-100106,Andrewfurt Medical Center,Alanton,PA,260263
+HSP-US-100107,Wallport Medical Center,New Laurie,SC,492077
+HSP-US-100108,New John Medical Center,Lake Colton,SD,899550
+HSP-US-100109,West Kristinaton Medical Center,Jessicaland,LA,269396
+HSP-US-100110,Julieburgh Medical Center,East Kristin,MN,665579
+HSP-US-100111,Mariaview Medical Center,Coffeyport,MA,916449
+HSP-US-100112,South Sydneyberg Medical Center,Port Erica,MO,656116
+HSP-US-100113,Christopherfurt Medical Center,West Amandamouth,TX,100599
+HSP-US-100114,Brendastad Medical Center,Lake Jesustown,OH,728038
+HSP-US-100115,Rosebury Medical Center,Lake Madisonport,MT,439902
+HSP-US-100116,East Brandonton Medical Center,Wendyville,IA,612340
+HSP-US-100117,South Shawn Medical Center,Matthewsberg,MT,120422
+HSP-US-100118,Port Tracychester Medical Center,Antoniostad,NV,217301
+HSP-US-100119,Sampsonstad Medical Center,Lake Michaelstad,MO,480612
+HSP-US-100120,Jamesville Medical Center,Davisborough,SC,972064
+HSP-US-100121,North Kristinbury Medical Center,Port Anne,WV,945964
+HSP-US-100122,New Jason Medical Center,West Kim,PA,422451
+HSP-US-100123,West Micheleberg Medical Center,New John,DE,351083
+HSP-US-100124,East Alexisbury Medical Center,Alfredview,DC,160738
+HSP-US-100125,Foxland Medical Center,Weststad,OR,352572
+HSP-US-100126,South Williamton Medical Center,Stephentown,NJ,694916
+HSP-US-100127,Simmonsville Medical Center,Josephmouth,CO,182582
+HSP-US-100128,Charleneland Medical Center,West Claudia,OH,189814
+HSP-US-100129,Oscarhaven Medical Center,Shawnchester,WY,867460
+HSP-US-100130,Port Dianaside Medical Center,South Shannon,MT,609597
+HSP-US-100131,Mariafurt Medical Center,Blairmouth,MD,955662
+HSP-US-100132,Nicholasberg Medical Center,Jonesland,NE,172574
+HSP-US-100133,Lake Joanneberg Medical Center,New Sueside,TN,897549
+HSP-US-100134,South Michaelchester Medical Center,West Carolinestad,OK,658582
+HSP-US-100135,East Diane Medical Center,Port Daniel,OH,903035
+HSP-US-100136,Dannyview Medical Center,Port Roy,WI,231869
+HSP-US-100137,New Sarahview Medical Center,East Joshuaport,MA,234628
+HSP-US-100138,Adamberg Medical Center,Jonestown,WA,791798
+HSP-US-100139,South Robert Medical Center,Ericport,MD,598369
+HSP-US-100140,North Ericton Medical Center,West Scottchester,PA,676510
+HSP-US-100141,Perryborough Medical Center,West Russellport,TX,273148
+HSP-US-100142,Roseport Medical Center,East Randallton,IL,377932
+HSP-US-100143,Sierraberg Medical Center,Keithville,NM,653306
+HSP-US-100144,Thompsonfurt Medical Center,New Angelica,MI,736059
+HSP-US-100145,South Michelleton Medical Center,Smithland,MD,543692
+HSP-US-100146,Berrychester Medical Center,Dariustown,GA,322086
+HSP-US-100147,Collierstad Medical Center,South Meganbury,OR,665492
+HSP-US-100148,Warrenfurt Medical Center,Juliebury,WI,891952
+HSP-US-100149,North William Medical Center,New Williamstad,VA,865388
+HSP-US-100150,East Curtis Medical Center,Jamesberg,WV,823378
+HSP-US-100151,East Stephaniefort Medical Center,Webstershire,TX,310922
+HSP-US-100152,Michellemouth Medical Center,South Carlos,SC,847581
+HSP-US-100153,Laurashire Medical Center,West Williamport,NV,426858
+HSP-US-100154,North Miguelport Medical Center,Lake Michelleland,PA,518373
+HSP-US-100155,Fordside Medical Center,South Reginashire,ID,804314
+HSP-US-100156,Cassidyhaven Medical Center,North Shannon,MA,781446
+HSP-US-100157,New Debbieton Medical Center,Lake Samuel,NC,491559
+HSP-US-100158,West Nathan Medical Center,Paulmouth,PA,559381
+HSP-US-100159,Port Crystalmouth Medical Center,West Codyfurt,KS,642717
+HSP-US-100160,West Christopher Medical Center,West Kyle,UT,573417
+HSP-US-100161,Andersonland Medical Center,Angelicamouth,DC,226882
+HSP-US-100162,Lake Ellenhaven Medical Center,Andrewport,IL,359947
+HSP-US-100163,Staceyfort Medical Center,East Zoe,CA,335612
+HSP-US-100164,Meganville Medical Center,Lake Matthewberg,MS,167136
+HSP-US-100165,East Henry Medical Center,Lake Samuel,MN,454508
+HSP-US-100166,South Cheryl Medical Center,Youngbury,WY,122056
+HSP-US-100167,Mckeeborough Medical Center,Erikashire,NH,716886
+HSP-US-100168,Kimberlyhaven Medical Center,Burchborough,PA,680828
+HSP-US-100169,Port John Medical Center,Sawyerside,VT,341292
+HSP-US-100170,West Christopherburgh Medical Center,Shannonhaven,NE,717024
+HSP-US-100171,East Lisastad Medical Center,South Brianhaven,IA,330914
+HSP-US-100172,Vangstad Medical Center,North Lucas,VT,107540
+HSP-US-100173,Laceyberg Medical Center,West Samanthafort,DC,174441
+HSP-US-100174,Westtown Medical Center,North Jonathanberg,VA,842225
+HSP-US-100175,Rodriguezport Medical Center,West David,MT,761759
+HSP-US-100176,Brownfort Medical Center,Lake Zacharybury,FL,161733
+HSP-US-100177,Rubenstad Medical Center,New Robert,TN,340062
+HSP-US-100178,New Theresaland Medical Center,South Morganton,MS,170674
+HSP-US-100179,Jontown Medical Center,Kristinastad,VA,132938
+HSP-US-100180,Port Bonniemouth Medical Center,North Michael,SD,446479
+HSP-US-100181,Port Kimberly Medical Center,Pollardfort,HI,174299
+HSP-US-100182,North Jennifer Medical Center,Johnsonborough,WY,639131
+HSP-US-100183,North Leslie Medical Center,Zacharyside,KS,349565
+HSP-US-100184,Port Deborahport Medical Center,Michelleton,SD,392004
+HSP-US-100185,Joshuastad Medical Center,Prestonmouth,MS,801474
+HSP-US-100186,Terrifort Medical Center,Richardsonhaven,CO,608993
+HSP-US-100187,Millerburgh Medical Center,Manuelland,TN,324643
+HSP-US-100188,Kirkchester Medical Center,Lake Scott,AZ,665427
+HSP-US-100189,Christinachester Medical Center,Danielleton,TN,238739
+HSP-US-100190,Coxburgh Medical Center,East Melindamouth,DC,858490
+HSP-US-100191,East Kimberlystad Medical Center,Patrickshire,PA,698782
+HSP-US-100192,Lake Shannon Medical Center,Nathanland,DC,704201
+HSP-US-100193,Raymondview Medical Center,North Anthony,NM,595631
+HSP-US-100194,Mcintyreville Medical Center,Kimberlymouth,RI,354801
+HSP-US-100195,Heatherfort Medical Center,North Derek,NV,922733
+HSP-US-100196,Lake Sean Medical Center,Port Evelynmouth,MI,595948
+HSP-US-100197,New Amberport Medical Center,Lake Jenna,SC,946721
+HSP-US-100198,Port Michael Medical Center,North Tracie,DC,526833
+HSP-US-100199,Port Troy Medical Center,Angelastad,OH,299659
+HSP-US-100200,New Nicole Medical Center,West Raymondfort,MT,198907
+HSP-US-100201,Morrowland Medical Center,West Dawn,NH,201639
+HSP-US-100202,Davidside Medical Center,Port Tammy,NY,790993
+HSP-US-100203,Port Davidberg Medical Center,Fredmouth,IN,551989
+HSP-US-100204,Staceyhaven Medical Center,Meghanview,SC,471507
+HSP-US-100205,Davidport Medical Center,New Danielleshire,FL,544154
+HSP-US-100206,Lake Claudia Medical Center,Meganshire,AK,531071
+HSP-US-100207,North Stacyshire Medical Center,Debrashire,RI,589710
+HSP-US-100208,South Pamelaside Medical Center,Dawnport,IA,864491
+HSP-US-100209,Evansland Medical Center,East Scottfort,IL,156802
+HSP-US-100210,Catherinemouth Medical Center,Jessicastad,DC,806073
+HSP-US-100211,Zacharyville Medical Center,Johnville,NV,785197
+HSP-US-100212,East Colin Medical Center,Soniachester,GA,777568
+HSP-US-100213,Sarahmouth Medical Center,Port Erik,NH,203198
+HSP-US-100214,Kochfort Medical Center,North Sierrahaven,IA,163556
+HSP-US-100215,New Michael Medical Center,West Troyfort,ND,522179
+HSP-US-100216,Port Danielberg Medical Center,Jessicafurt,AZ,863587
+HSP-US-100217,Williamsside Medical Center,West Angela,MS,455784
+HSP-US-100218,Duranview Medical Center,East Theresafurt,WY,939482
+HSP-US-100219,Angelastad Medical Center,East Carrie,NY,214576
+HSP-US-100220,North Benjaminmouth Medical Center,Stoneberg,NY,360735
+HSP-US-100221,West Sarah Medical Center,Franciscoport,MA,300896
+HSP-US-100222,Ericksonport Medical Center,Cabrerastad,TX,299448
+HSP-US-100223,South Brandytown Medical Center,Bakershire,IN,662336
+HSP-US-100224,New Timothyhaven Medical Center,Hernandezbury,OK,570405
+HSP-US-100225,East Andrewmouth Medical Center,Hernandezborough,NY,246991
+HSP-US-100226,Salaston Medical Center,New Jared,TN,542374
+HSP-US-100227,Foxmouth Medical Center,South Rhonda,ND,292401
+HSP-US-100228,Ericaview Medical Center,Leebury,OH,392075
+HSP-US-100229,Jeffreyport Medical Center,Janetfort,NJ,585100
+HSP-US-100230,Annview Medical Center,Davidside,MO,361941
+HSP-US-100231,Stephanieberg Medical Center,Bobbyland,NV,179046
+HSP-US-100232,Julieborough Medical Center,Port Amanda,UT,564656
+HSP-US-100233,Derrickshire Medical Center,East Brent,NC,947272
+HSP-US-100234,Lake Jesse Medical Center,South Markfort,TX,997546
+HSP-US-100235,North Tamara Medical Center,South Denise,NJ,677057
+HSP-US-100236,Santosport Medical Center,Justinton,WI,202664
+HSP-US-100237,Lake Audreyside Medical Center,East Robertburgh,AZ,153045
+HSP-US-100238,Frenchburgh Medical Center,Nancytown,OK,783823
+HSP-US-100239,West Justinside Medical Center,Smallberg,NY,666847
+HSP-US-100240,Nelsonville Medical Center,Franciscomouth,KS,976638
+HSP-US-100241,North Jill Medical Center,Ashleyborough,RI,115474
+HSP-US-100242,Wilcoxhaven Medical Center,Christopherville,DC,197793
+HSP-US-100243,Morrisbury Medical Center,West Patrickmouth,KY,890170
+HSP-US-100244,Kevinshire Medical Center,West Desireebury,TN,989921
+HSP-US-100245,South Kurtfurt Medical Center,Hannahport,RI,347861
+HSP-US-100246,East Susan Medical Center,Hernandezstad,UT,274389
+HSP-US-100247,Toddborough Medical Center,Lake Karen,WY,526156
+HSP-US-100248,New Seanstad Medical Center,New Danielside,NY,609231
+HSP-US-100249,New Amanda Medical Center,West Melissa,DE,604740
+HSP-US-100250,Lake Brandy Medical Center,New Seanton,DC,324130
